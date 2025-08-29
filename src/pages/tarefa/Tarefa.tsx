@@ -13,8 +13,7 @@ function Tarefa() {
       setTarefa('');
     }
     
-    
-  
+
 
   }, [completed])
 
